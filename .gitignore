@@ -1,0 +1,16 @@
+echo "*.txt
+*.json
+__pycache__/
+*.pyc
+*.pyo
+.vscode/
+.idea/
+*.log
+emails.txt
+credentials.txt
+tokens.txt
+subdomains.txt
+paths.txt
+parameters.txt
+report.json
+wordlist.txt" > .gitignore
